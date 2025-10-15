@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estética Full Belleza</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #fff0f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+header {
+  background-image: url('https://images.unsplash.com/photo-1603978771152-88b1384f5b05');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+  box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.4); /* oscurecer imagen para legibilidad */
+}
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #ffc1cc;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      margin: 0 20px;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #e91e63;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #e91e63;
+      margin-bottom: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px 0 5px;
+      color: #d81b60;
+    }
+
+    .card p {
+      padding: 0 15px 15px;
+    }
+
+    .about {
+      background-image: url('https://images.unsplash.com/photo-1588776814483-755207d4ec64');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 20px;
+    }
+
+    .about h2 { color: white; }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .prices table {
+      margin: 20px auto;
+      width: 80%;
+      border-collapse: collapse;
+    }
+
+    .prices th, .prices td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      background: white;
+    }
+
+    .prices th {
+      background-color: #f8bbd0;
+      color: white;
+    }
+
+    .form-container {
+      max-width: 600px;
+      margin: auto;
+      text-align: left;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    form button {
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #d81b60;
+    }
+
+    footer {
+      background-color: #f8bbd0;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-direction: column; }
+      .prices table, .form-container { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Estética Full Belleza</h1>
+    <p>Realza tu belleza natural con los mejores tratamientos</p>
+	 <img src="imagenes/estetica.jfif" alt="estetica" width="50%">
+  </header>
+
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#precios">Precios</a>
+    <a href="#citas">Agendar Cita</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="servicios">
+    <h2>Servicios Estéticos</h2>
+    <div class="services">
+      <div class="card">
+        <img src="imagenes/cara.jfif" alt="estetica" width="100%">
+
+        <h3>Faciales</h3>
+        <p>Limpieza profunda, hidratación y rejuvenecimiento.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/laser.jfif" alt="Depilación Láser">
+        <h3>Depilación Láser</h3>
+        <p>Eliminación duradera del vello corporal.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/uña.jfif" alt="Uñas y Manicure">
+        <h3>Uñas & Manicure</h3>
+        <p>Diseños modernos, esmaltado permanente y cuidado.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/espalda.jfif" alt="Masajes">
+        <h3>Masajes</h3>
+        <p>Relajantes, descontracturantes y terapéuticos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices" id="precios">
+    <h2>Precios de Servicios</h2>
+    <table>
+      <tr>
+        <th>Servicio</th>
+        <th>Precio</th>
+      </tr>
+      <tr>
+        <td>Facial completo</td>
+        <td>$60.000</td>
+      </tr>
+      <tr>
+        <td>Depilación Láser</td>
+        <td>$100.000</td>
+      </tr>
+      <tr>
+        <td>Manicure + Decoración</td>
+        <td>$35.000</td>
+      </tr>
+      <tr>
+        <td>Masaje corporal</td>
+        <td>$80.000</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="citas">
+    <h2>Agendar una Cita</h2>
+    <div class="form-container">
+      <form action="#" method="POST">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+
+        <label for="servicio">Servicio:</label>
+        <select id="servicio" name="servicio" required>
+          <option value="">Seleccione uno</option>
+          <option value="facial">Facial</option>
+          <option value="laser">Depilación Láser</option>
+          <option value="manicure">Manicure</option>
+          <option value="masaje">Masaje</option>
+        </select>
+
+        <label for="fecha">Fecha deseada:</label>
+        <input type="date" id="fecha" name="fecha" required>
+
+        <label for="mensaje">Comentarios adicionales:</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Agendar Cita</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="about" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En Estética Full Belleza nos dedicamos al bienestar, salud y estética. Contamos con profesionales altamente capacitados, productos de alta calidad y atención personalizada para que vivas una experiencia única.
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Calle 15, Cali, Colombia</p>
+    <p>📞 +57 310 435 8502</p>
+    <p>📧 esteticafull13@.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Estética Full Belleza. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
